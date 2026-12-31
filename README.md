@@ -1,34 +1,30 @@
 
-# Hi, I'm Pulak! 👋
 
-I'm a first-year undergraduate student at **IIT (BHU), Varanasi**, pursuing Metallurgical Engineering.
+# C++ Learning Journey 🚀
 
-I'm interested in software development, problem-solving, technology and exploring how things work.
+This repository documents my journey learning C++ and strengthening my programming fundamentals through practice and problem-solving.
 
-## 📊 Competitive Programming Progress
+## 📚 What I'm Learning
+- C++ fundamentals
+- Functions and arrays
+- Pointers and references
+- Object-oriented programming
+- STL (Standard Template Library)
+- Data Structures and Algorithms
+
+## 🏆 Competitive Programming
 
 | Platform | Rating | Problems Solved |
 |---|---:|---:|
 | Codeforces | 851 | 75 |
 
-[Visit my Codeforces Profile](https://codeforces.com/profile/pulaksingh)
+[My Codeforces Profile](https://codeforces.com/profile/pulaksingh)
 
-
-### 💻 Tech & Interests
-- Programming in C++
-- Python fundamentals
-- Data Structures and Algorithms
-- Competitive Programming
-- Exploring software development and product building
-
-### 🏆 Competitive Programming
-
-- **Codeforces Rating:** 851
-- **Problems Solved:** 75
-- **Profile:** [Codeforces](https://codeforces.com/profile/pulaksingh)
-
-### 🔧 Currently Working On
+## 🎯 Current Focus
 - Strengthening C++ and STL fundamentals
+- Improving algorithmic thinking
+- Practising competitive programming
+damentals
 - Improving problem-solving skills
 - Practising Data Structures and Algorithms
 - Exploring new areas of technology
