@@ -5,6 +5,15 @@ I'm a first-year undergraduate student at **IIT (BHU), Varanasi**, pursuing Meta
 
 I'm interested in software development, problem-solving, technology and exploring how things work.
 
+## 📊 Competitive Programming Progress
+
+| Platform | Rating | Problems Solved |
+|---|---:|---:|
+| Codeforces | 851 | 75 |
+
+[Visit my Codeforces Profile](https://codeforces.com/profile/pulaksingh)
+
+
 ### 💻 Tech & Interests
 - Programming in C++
 - Python fundamentals
